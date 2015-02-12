@@ -37,7 +37,7 @@ have an `aside` toggle button within the `ai-aside-nav` or the `ai-bar-nav`
 
 #####_ai.styl
 
-```CSS
+```styl
 .a-interface
     position        : relative
     flex-direction  : column
