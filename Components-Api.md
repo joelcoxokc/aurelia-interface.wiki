@@ -36,22 +36,20 @@ have an `aside` toggle button within the `ai-aside-nav` or the `ai-bar-nav`
  - defaults: `{size:'sm', expand:false, fixed:true, brand:'path/to/brand/view'}
 
 #####_ai.styl
-```stylus
 
+```CSS
 .a-interface
-  position        : relative
-  flex-direction  : column
-  background-color: $grey.lighten-4
-  flex-container()
-  min-max-height(100%)
-  min-max-width(100%)
+    position        : relative
+    flex-direction  : column
+    background-color: $grey.lighten-4
+    flex-container()
+    min-max-height(100%)
+    min-max-width(100%)
 
-  &.is-row
-    flex-direction row
-  &.is-column
-    flex-direction column
-
-
+    &.is-row
+        flex-direction row
+    &.is-column
+        flex-direction column
 ```
 
 
