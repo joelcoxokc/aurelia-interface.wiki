@@ -35,6 +35,25 @@ have an `aside` toggle button within the `ai-aside-nav` or the `ai-bar-nav`
  - The bar property is similar to **aside** Property, However the defaults are different
  - defaults: `{size:'sm', expand:false, fixed:true, brand:'path/to/brand/view'}
 
+#####_ai.styl
+```stylus
+
+.a-interface
+  position        : relative
+  flex-direction  : column
+  background-color: $grey.lighten-4
+  flex-container()
+  min-max-height(100%)
+  min-max-width(100%)
+
+  &.is-row
+    flex-direction row
+  &.is-column
+    flex-direction column
+
+
+```
+
 
 # ai-nav
 
