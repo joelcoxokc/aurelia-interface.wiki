@@ -1,7 +1,7 @@
 #a-interface
 
 This is the primary wrapping Layer around your component based application. 
-Example: 
+Example Usage: 
 ```html
 <a-interface 
              direction="row || column"             
@@ -54,9 +54,49 @@ have an `aside` toggle button within the `ai-aside-nav` or the `ai-bar-nav`
 
 
 # ai-nav
+Aurelia Interface Navigation components
 
 
 ## ai-nav-bar
+ - The Top Dynamic Navigation bar for your application
+Example Usage: **NOTE** this is the current template. Not Final
+
+```html
+<template>
+  <import from="./ui-toggle"></import>
+
+  <nav class="nav-bar-container" role="navigation">
+    <div class="nav-bar-header header-right">
+
+      <button type="button" 
+                    class="nav-bar-toggle"
+                    click.trigger="toggle()">
+          <i class="mdi-navigation-menu"></i></button>
+
+      <a class="ai-bar-brand nav-right">
+         <i class="fa fa-home"></i>
+        <span>${router.title}</span>
+      </a>
+
+    </div>
+
+    <div class="nav-bar-content">
+      <div id="bs-example-navbar-collapse-1"
+           class="ai-collapse nav-bar-collapse ${showing ? 'open' : ''}">
+
+        <ul class="ai-nav-actions actions-right">
+          <li repeat.for="row of router.navigation" class="${row.isActive ? 'active' : ''}">
+            <a class="waves-effect waves-light" href.bind="row.href">${row.title}</a>
+          </li>
+          <ai-toggle toggle.call="aside.toggle()" icon="mdi-navigation-menu"/>
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+</template>
+
+```
 
 ## ai-nav-aside
 
